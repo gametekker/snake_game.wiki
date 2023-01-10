@@ -4,13 +4,13 @@ This is a modified version of the Snake Game. The game involves a viper that is 
 <br>
 https://youtu.be/wpyOpq2vrAQ
 <br>
-#**The following project includes:**
+##The following project includes:
 <br>
 * compiled code for the Mbed
 * Python program to turn png images to sprites that display on the mBed ULCD
 *_png_to_sprite (useful for backgrounds, solid blocks)_ 
 *_png_to_animation (useful for graphics that overlay onto other displayed images)_
 <br>
-#**Some images of the game are shown below:**
+##Some images of the game are shown below:
 ![Menu Screen](https://imgur.com/9j8dPdG)
 _Above is a demonstration of the interactive menu screen. graphics that display on the uLCD created using png_to_sprite._
