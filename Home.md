@@ -7,5 +7,5 @@ https://youtu.be/wpyOpq2vrAQ
 *_png_to_sprite (useful for backgrounds, solid blocks)_ 
 *_png_to_animation (useful for graphics that overlay onto other displayed images)_
 ## Some images of the game are shown below:
-![Menu Screen](https://imgur.com/9j8dPdG)
+![Imgur](https://i.imgur.com/9j8dPdG.jpg)
 _Above is a demonstration of the interactive menu screen. graphics that display on the uLCD created using png_to_sprite._
