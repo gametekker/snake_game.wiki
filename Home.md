@@ -10,3 +10,5 @@ https://youtu.be/wpyOpq2vrAQ
 ![Imgur](https://i.imgur.com/9j8dPdG.jpg)
 <br>
 _Above is a demonstration of the interactive menu screen. graphics that display on the uLCD created using png_to_sprite._
+![Imgur](https://i.imgur.com/rQZH4kX.jpg)
+_Above is a demonstration of the gameplay, the viper navigating around a custom map._
